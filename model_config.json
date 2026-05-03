@@ -1,0 +1,48 @@
+{
+  "models": [
+    {
+      "name": "logreg_l2_C1",
+      "type": "logistic",
+      "params": {
+        "C": 1.0,
+        "solver": "saga",
+        "l1_ratio": 0,
+        "class_weight": "balanced",
+        "max_iter": 1000
+      }
+    },
+    {
+      "name": "logreg_l2_C0.5",
+      "type": "logistic",
+      "params": {
+        "C": 0.5,
+        "solver": "saga",
+        "l1_ratio": 0,
+        "class_weight": "balanced",
+        "max_iter": 1000
+      }
+    },
+    {
+      "name": "logreg_l1",
+      "type": "logistic",
+      "params": {
+        "C": 1.0,
+        "solver": "saga",
+        "l1_ratio": 1,
+        "class_weight": "balanced",
+        "max_iter": 1000
+      }
+    },
+    {
+      "name": "logreg_strong_reg",
+      "type": "logistic",
+      "params": {
+        "C": 0.1,
+        "solver": "saga",
+        "l1_ratio": 0,
+        "class_weight": "balanced",
+        "max_iter": 1000
+      }
+    }
+  ]
+}
